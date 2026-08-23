@@ -1,0 +1,39 @@
+:root {
+  --font-family: "Roboto", sans-serif;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+header {
+
+.conteiner{
+    display: flex;
+            justify-content: space-between;
+
+    nav {
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            li {
+                list-style-type: none;
+                padding: 10px;
+                text-align: center;
+                a {
+                    text-decoration: none;
+                    font-family: var(--font-family);
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 117%;
+                    letter-spacing: 0.03em;
+                    text-align: center;
+                    color: #000;
+
+                }
+            }
+        }
+    }
+}
+}
